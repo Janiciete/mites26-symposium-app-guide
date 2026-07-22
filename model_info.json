@@ -1,0 +1,94 @@
+{
+  "task": "classification",
+  "sklearn_version": "1.8.0",
+  "features": [
+    {
+      "name": "measurement_a",
+      "label": "Measurement A",
+      "widget": "slider",
+      "dtype": "float",
+      "min": -10.027,
+      "max": 102.327,
+      "step": 1.1235,
+      "default": 49.13
+    },
+    {
+      "name": "measurement_b",
+      "label": "Measurement B",
+      "widget": "slider",
+      "dtype": "float",
+      "min": 0.0,
+      "max": 325.644,
+      "step": 3.2564,
+      "default": 51.15
+    },
+    {
+      "name": "count_of_events",
+      "label": "Count Of Events",
+      "widget": "slider",
+      "dtype": "int",
+      "min": 0,
+      "max": 13,
+      "step": 1,
+      "default": 4
+    },
+    {
+      "name": "rating_1_to_5",
+      "label": "Rating 1 To 5",
+      "widget": "select_number",
+      "dtype": "int",
+      "options": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "default": 1
+    },
+    {
+      "name": "category",
+      "label": "Category",
+      "widget": "select",
+      "dtype": "str",
+      "options": [
+        "type_x",
+        "type_y",
+        "type_z"
+      ],
+      "default": "type_x"
+    },
+    {
+      "name": "region",
+      "label": "Region",
+      "widget": "select",
+      "dtype": "str",
+      "options": [
+        "north",
+        "south"
+      ],
+      "default": "north"
+    },
+    {
+      "name": "has_flag",
+      "label": "Has Flag",
+      "widget": "checkbox",
+      "dtype": "bool",
+      "default": false
+    }
+  ],
+  "classes": {
+    "0": "Low Risk",
+    "1": "High Risk"
+  },
+  "check_row": {
+    "measurement_a": 67.88,
+    "measurement_b": 54.52,
+    "count_of_events": 1,
+    "rating_1_to_5": 2,
+    "category": "type_x",
+    "region": "north",
+    "has_flag": false
+  },
+  "check_prediction": "0"
+}
